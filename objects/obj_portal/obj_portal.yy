@@ -1,7 +1,9 @@
 {
   "$GMObject":"",
   "%Name":"obj_portal",
-  "eventList":[],
+  "eventList":[
+    {"$GMEvent":"v1","%Name":"","collisionObjectId":{"name":"obj_player","path":"objects/obj_player/obj_player.yy",},"eventNum":0,"eventType":4,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
+  ],
   "managed":true,
   "name":"obj_portal",
   "overriddenProperties":[],
@@ -23,7 +25,11 @@
   "physicsShape":1,
   "physicsShapePoints":[],
   "physicsStartAwake":true,
-  "properties":[],
+  "properties":[
+    {"$GMObjectProperty":"v2","%Name":"sala","filters":[
+        "GMRoom",
+      ],"listItems":[],"multiselect":false,"name":"sala","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resource":{"name":"rm_sala1","path":"rooms/rm_sala1/rm_sala1.yy",},"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"rm_sala1","varType":5,},
+  ],
   "resourceType":"GMObject",
   "resourceVersion":"2.0",
   "solid":false,
