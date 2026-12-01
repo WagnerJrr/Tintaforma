@@ -10,3 +10,8 @@ if(_player)
         caixa_dialogo = instance_create_layer(x, y -30, "dialogo", obj_caixa_texto);
     }
 }
+
+if(!_player and caixa_dialogo)
+{
+    instance_destroy(caixa_dialogo)
+}

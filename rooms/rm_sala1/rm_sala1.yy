@@ -19,6 +19,7 @@
     {"name":"inst_74CD2F9D","path":"rooms/rm_sala1/rm_sala1.yy",},
     {"name":"inst_49DBA614","path":"rooms/rm_sala1/rm_sala1.yy",},
     {"name":"inst_3F5D5E17","path":"rooms/rm_sala1/rm_sala1.yy",},
+    {"name":"inst_65E155D9","path":"rooms/rm_sala1/rm_sala1.yy",},
   ],
   "isDnd":false,
   "layers":[
@@ -61,6 +62,7 @@
         ],"TileDataFormat":1,},"tilesetId":{"name":"tl_level","path":"tilesets/tl_level/tl_level.yy",},"userdefinedDepth":false,"visible":true,"x":0,"y":0,},
     {"$GMRInstanceLayer":"","%Name":"portas","depth":600,"effectEnabled":true,"effectType":null,"gridX":4,"gridY":16,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"instances":[
         {"$GMRInstance":"v4","%Name":"inst_3F5D5E17","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_3F5D5E17","objectId":{"name":"obj_placa","path":"objects/obj_placa/obj_placa.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":88.0,"y":160.0,},
+        {"$GMRInstance":"v4","%Name":"inst_65E155D9","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_65E155D9","objectId":{"name":"obj_placa","path":"objects/obj_placa/obj_placa.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":248.0,"y":96.0,},
       ],"layers":[],"name":"portas","properties":[],"resourceType":"GMRInstanceLayer","resourceVersion":"2.0","userdefinedDepth":false,"visible":true,},
     {"$GMRAssetLayer":"","%Name":"decoracao_fundo","assets":[
         {"$GMRSpriteGraphic":"v1","%Name":"graphic_1E9F59D5","animationSpeed":1.0,"colour":4294967295,"frozen":false,"headPosition":0.0,"ignore":false,"inheritedItemId":null,"inheritItemSettings":false,"name":"graphic_1E9F59D5","resourceType":"GMRSpriteGraphic","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"spriteId":{"name":"spr_tocha","path":"sprites/spr_tocha/spr_tocha.yy",},"x":64.0,"y":144.0,},
