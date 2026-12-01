@@ -42,7 +42,7 @@
     ],
     "top":1,
   },
-  "origin":0,
+  "origin":1,
   "parent":{
     "name":"level",
     "path":"folders/Sprites/level.yy",
@@ -94,7 +94,7 @@
     ],
     "visibleRange":null,
     "volume":1.0,
-    "xorigin":0,
+    "xorigin":16,
     "yorigin":0,
   },
   "swatchColours":null,

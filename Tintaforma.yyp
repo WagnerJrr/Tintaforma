@@ -50,6 +50,7 @@
   ],
   "ForcedPrefabProjectReferences":[
     {"link":"io.gamemaker.gmparticlepresets-1.0.0","name":"io.gamemaker.gmparticlepresets-1.0.0","path":"io.gamemaker.gmparticlepresets-1.0.0.yyp",},
+    {"link":"io.gamemaker.sdfshaders-1.0.0","name":"io.gamemaker.sdfshaders-1.0.0","path":"io.gamemaker.sdfshaders-1.0.0.yyp",},
   ],
   "IncludedFiles":[],
   "isEcma":false,
@@ -61,6 +62,7 @@
   },
   "name":"Tintaforma",
   "resources":[
+    {"id":{"name":"fnt_dialogo","path":"fonts/fnt_dialogo/fnt_dialogo.yy",},},
     {"id":{"name":"Como usar","path":"notes/Como usar/Como usar.yy",},},
     {"id":{"name":"obj_andaime","path":"objects/obj_andaime/obj_andaime.yy",},},
     {"id":{"name":"obj_caixa_texto","path":"objects/obj_caixa_texto/obj_caixa_texto.yy",},},
