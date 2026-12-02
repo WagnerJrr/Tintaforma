@@ -10,8 +10,11 @@ if(_player)
         caixa_dialogo = instance_create_layer(x, y -30, "dialogo", obj_caixa_texto);
     }
 }
-
-if(!_player and caixa_dialogo)
+else
 {
-    instance_destroy(caixa_dialogo)
+    if(instance_exists(caixa_dialogo))
+    {
+       //avisando que ela pode se destruir
+       caixa_dialogo.destruir = true
+    }
 }
