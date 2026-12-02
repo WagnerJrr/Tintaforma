@@ -12,7 +12,7 @@ iniciando = function()
    //fazneod ele subir um pouco
    y = lerp(y, ystart - 40, .1)
    
-   if(y <= ystart - 29)
+   if(y <= ystart - 35)
    {
        desenhar_texto = true
    }
@@ -22,7 +22,7 @@ iniciando = function()
 finalizando = function()
 {
     //diminuindo
-    image_xscale = lerp(image_xscale, 0, .1)
+    image_xscale = lerp(image_xscale, .5, .1)
     
     //transparente
     image_alpha = lerp(image_alpha, 0, .2)

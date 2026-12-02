@@ -12,7 +12,9 @@ draw_set_valign(fa_top)
 //desenhando texto
 var _marg = 3
 var _x = x - sprite_width / 2 + _marg
-draw_text_transformed(_x, y, texto, 0.1, 0.1, 0)
+var _larg = (sprite_width * 10) - (_marg * 20)
+
+draw_text_ext_transformed(_x, y, texto, 50, _larg, .1, .1, 0);
 
 //reset fonte
 draw_set_font(-1)

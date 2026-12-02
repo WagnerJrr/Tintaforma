@@ -29,6 +29,7 @@
     {"name":"inst_5A9D7342","path":"rooms/rm_sala2/rm_sala2.yy",},
     {"name":"inst_63CC3FAF","path":"rooms/rm_sala2/rm_sala2.yy",},
     {"name":"inst_7477AE17","path":"rooms/rm_sala2/rm_sala2.yy",},
+    {"name":"inst_493242FC","path":"rooms/rm_sala2/rm_sala2.yy",},
   ],
   "isDnd":false,
   "layers":[
@@ -63,6 +64,9 @@
             {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_portal","path":"objects/obj_portal/obj_portal.yy",},"propertyId":{"name":"sala","path":"objects/obj_portal/obj_portal.yy",},"resource":{"name":"rm_sala1","path":"rooms/rm_sala1/rm_sala1.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"rm_sala1",},
           ],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":640.0,"y":128.0,},
         {"$GMRInstance":"v4","%Name":"inst_7477AE17","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_7477AE17","objectId":{"name":"obj_plataforma_pequena","path":"objects/obj_plataforma_pequena/obj_plataforma_pequena.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":104.0,"y":128.0,},
+        {"$GMRInstance":"v4","%Name":"inst_493242FC","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_493242FC","objectId":{"name":"obj_placa","path":"objects/obj_placa/obj_placa.yy",},"properties":[
+            {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_placa","path":"objects/obj_placa/obj_placa.yy",},"propertyId":{"name":"texto_placa","path":"objects/obj_placa/obj_placa.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"Para abrir as portas você precisará de uma chave",},
+          ],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":504.0,"y":80.0,},
       ],"layers":[],"name":"level","properties":[],"resourceType":"GMRInstanceLayer","resourceVersion":"2.0","userdefinedDepth":false,"visible":true,},
     {"$GMRInstanceLayer":"","%Name":"enfeite","depth":300,"effectEnabled":true,"effectType":null,"gridX":16,"gridY":16,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"instances":[
         {"$GMRInstance":"v4","%Name":"inst_38AEAA9E","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_38AEAA9E","objectId":{"name":"obj_tocha","path":"objects/obj_tocha/obj_tocha.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":32.0,"y":64.0,},

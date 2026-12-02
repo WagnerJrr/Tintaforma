@@ -8,6 +8,7 @@ if(_player)
     {
         //vou criar minha caixa de dialogo
         caixa_dialogo = instance_create_layer(x, y -30, "dialogo", obj_caixa_texto);
+        obj_caixa_texto.texto = texto_placa;
     }
 }
 else
